@@ -1,0 +1,87 @@
+DIALSIG  Internet Signatures for The Major BBS v10     Install Guide  v5.0.1
+============================================================================
+
+Puts a user's signature under every message that leaves the BBS for the
+internet, and shows the user's plan to whoever looks them up with Finger.
+
+WHAT YOU NEED
+- The Major BBS v10 (default folder C:\BBSV10).  Nothing else is installed:
+  no runtimes.  Setup adds one entry to Windows Settings > Apps, so you
+  can uninstall it there.
+- Internet mail on the BBS (GALSMTP) for the email signatures, and the
+  Finger server (GALFINGD) for the plans.  Without one of them the BBS runs
+  as always and only that part does nothing.
+
+OPTION A: INSTALLER (easiest)
+1. Shut the BBS down completely.
+2. Double-click DIALSIG-v5.0.1-Setup.exe.
+   Windows may say "Windows protected your PC" because the file is new
+   and unsigned: click "More info", then "Run anyway".
+3. Check the folder (C:\BBSV10) and click Install.
+4. Start the BBS.
+
+OPTION B: ZIP
+1. Shut the BBS down completely.
+2. Upgrading?  Copy C:\BBSV10\DIALSIG.MSG to C:\BBSV10\DIALSIG\OLD.MSG and
+   delete C:\BBSV10\DIALSIG.MCV.
+3. Unzip DIALSIG-v5.0.1.zip into C:\BBSV10, keeping the folders.
+4. Upgrading and want to keep your CNF text edits?  In C:\BBSV10 run:
+     DIALSIG\DIALMRG DIALSIG\OLD.MSG DIALSIG.MSG DIALSIG.MSG
+5. Start the BBS.
+
+ADD IT TO THE MENU TREE (required)
+In the Menu Tree editor add a module page for "DIALSIG Internet Signatures",
+for example in your Email or Account menu.  The BBS only loads the module,
+and so only signs messages, while a menu page uses it.  If the module is
+missing from the offline editor's pick list, add the page with Menu
+Magician while the BBS is running.
+
+CHECK IT LOADED
+Restart the BBS and look in the Audit Trail:
+    SIGNATURES MODULE LOADED    the module is there
+    SIGNATURES CONNECTED        what it found: email, Finger, news
+"news none" is normal: the v10 module kit has no way in for newsgroup posts.
+
+SET IT UP
+It works as installed.  Every message to the internet gets the text of the
+BBS until the writer makes one of their own.  Open the page as Sysop:
+    D   the texts of the BBS, for users without their own, and the footer
+    S   the settings
+    L   users who have written a text       E   change a user's texts
+Then send yourself an email to an address outside the BBS and look at it.
+
+COMING FROM DIALSIG 1.0 TO 4.5 (WORLDGROUP)
+This is a new program with the same job.  The old DIALSIG.DAT and
+DIALSIG.MSG are not read: they are laid out differently.  Setup keeps the
+old MSG in DIALSIG\BACKUP, so you can copy your texts from it.  In the
+texts, write @USERID@, @EMAIL@ and @BBS@ where the old ones had text
+variables.  There is no activation code and no trial period any more.
+
+WHAT GETS INSTALLED
+In C:\BBSV10 (the BBS only looks for modules here):
+    DIALSIG.DLL   the module
+    DIALSIG.MDF   module definition
+    DIALSIG.MSG   options and text (the BBS builds DIALSIG.MCV from it)
+In C:\BBSV10\DIALSIG (everything else):
+    DIALSIG.TXT   this guide          DIALSIG.RLN  release notes
+    DIALMRG.EXE   keeps your text edits on an upgrade
+    DIALUNIN.EXE  uninstaller (installer version only)
+Created by the module:
+    DIALSIG.DAT   the signatures and plans
+    DIALSIG.CFG   the settings
+
+BACKUP
+Back up the DIALSIG folder with the BBS shut down.
+
+TESTING
+Every build walks a simulated BBS through every screen, in ANSI, plain text
+and RIP, and sends messages and Finger requests through stand-ins for the
+BBS's mail and Finger servers.  It has not run on a real board yet.
+
+SOURCES
+MBBS v10 Server Developer's Guide and module SDK; RFC 3676 (the "-- " line),
+RFC 5322 (email), RFC 1288 (Finger).
+
+CREDITS
+By Marc (Dialsoft) and Claude (Anthropic AI).  After the DialSoft Signature
+Editor 1.0 to 4.5 (1996 to 2003) by Richard Iglar and Phil Henning.
