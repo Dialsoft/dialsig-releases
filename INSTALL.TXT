@@ -1,4 +1,4 @@
-DIALSIG  Internet Signatures for The Major BBS v10     Install Guide  v5.0.1
+DIALSIG  Internet Signatures for The Major BBS v10     Install Guide  v5.1.1
 ============================================================================
 
 Puts a user's signature under every message that leaves the BBS for the
@@ -14,7 +14,7 @@ WHAT YOU NEED
 
 OPTION A: INSTALLER (easiest)
 1. Shut the BBS down completely.
-2. Double-click DIALSIG-v5.0.1-Setup.exe.
+2. Double-click DIALSIG-v5.1.1-Setup.exe.
    Windows may say "Windows protected your PC" because the file is new
    and unsigned: click "More info", then "Run anyway".
 3. Check the folder (C:\BBSV10) and click Install.
@@ -24,7 +24,7 @@ OPTION B: ZIP
 1. Shut the BBS down completely.
 2. Upgrading?  Copy C:\BBSV10\DIALSIG.MSG to C:\BBSV10\DIALSIG\OLD.MSG and
    delete C:\BBSV10\DIALSIG.MCV.
-3. Unzip DIALSIG-v5.0.1.zip into C:\BBSV10, keeping the folders.
+3. Unzip DIALSIG-v5.1.1.zip into C:\BBSV10, keeping the folders.
 4. Upgrading and want to keep your CNF text edits?  In C:\BBSV10 run:
      DIALSIG\DIALMRG DIALSIG\OLD.MSG DIALSIG.MSG DIALSIG.MSG
 5. Start the BBS.
@@ -43,11 +43,13 @@ Restart the BBS and look in the Audit Trail:
 "news none" is normal: the v10 module kit has no way in for newsgroup posts.
 
 SET IT UP
-It works as installed.  Every message to the internet gets the text of the
-BBS until the writer makes one of their own.  Open the page as Sysop:
-    D   the texts of the BBS, for users without their own, and the footer
+It works as installed.  Every message to the internet gets the standard
+signature until the writer makes one of their own.  For that, users press M,
+answer three short questions and pick a look.  Open the page as Sysop:
+    D   the standard texts, for users without their own, and the footer
     S   the settings
-    L   users who have written a text       E   change a user's texts
+    L   users who have made a text          E   change a user's texts
+The six looks are the texts LOOK1 to LOOK6 in CNF, level 6.
 Then send yourself an email to an address outside the BBS and look at it.
 
 COMING FROM DIALSIG 1.0 TO 4.5 (WORLDGROUP)
