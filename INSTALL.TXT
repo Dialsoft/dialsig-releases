@@ -1,8 +1,9 @@
-DIALSIG  Internet Signatures for The Major BBS v10     Install Guide  v5.1.1
+DIALSIG  Internet Signatures for The Major BBS v10     Install Guide  v5.2.1
 ============================================================================
 
 Puts a user's signature under every message that leaves the BBS for the
-internet, and shows the user's plan to whoever looks them up with Finger.
+internet, and if you like under the mail between your users too.  Shows the
+user's plan to whoever looks them up with Finger.
 
 WHAT YOU NEED
 - The Major BBS v10 (default folder C:\BBSV10).  Nothing else is installed:
@@ -14,7 +15,7 @@ WHAT YOU NEED
 
 OPTION A: INSTALLER (easiest)
 1. Shut the BBS down completely.
-2. Double-click DIALSIG-v5.1.1-Setup.exe.
+2. Double-click DIALSIG-v5.2.1-Setup.exe.
    Windows may say "Windows protected your PC" because the file is new
    and unsigned: click "More info", then "Run anyway".
 3. Check the folder (C:\BBSV10) and click Install.
@@ -24,7 +25,7 @@ OPTION B: ZIP
 1. Shut the BBS down completely.
 2. Upgrading?  Copy C:\BBSV10\DIALSIG.MSG to C:\BBSV10\DIALSIG\OLD.MSG and
    delete C:\BBSV10\DIALSIG.MCV.
-3. Unzip DIALSIG-v5.1.1.zip into C:\BBSV10, keeping the folders.
+3. Unzip DIALSIG-v5.2.1.zip into C:\BBSV10, keeping the folders.
 4. Upgrading and want to keep your CNF text edits?  In C:\BBSV10 run:
      DIALSIG\DIALMRG DIALSIG\OLD.MSG DIALSIG.MSG DIALSIG.MSG
 5. Start the BBS.
@@ -39,18 +40,25 @@ Magician while the BBS is running.
 CHECK IT LOADED
 Restart the BBS and look in the Audit Trail:
     SIGNATURES MODULE LOADED    the module is there
-    SIGNATURES CONNECTED        what it found: email, Finger, news
+    SIGNATURES CONNECTED        what it found: internet, BBS mail, Finger,
+                                news
 "news none" is normal: the v10 module kit has no way in for newsgroup posts.
 
 SET IT UP
 It works as installed.  Every message to the internet gets the standard
 signature until the writer makes one of their own.  For that, users press M,
 answer three short questions and pick a look.  Open the page as Sysop:
+    C   check: what is on, what is off and why, and a test message
     D   the standard texts, for users without their own, and the footer
     S   the settings
     L   users who have made a text          E   change a user's texts
 The six looks are the texts LOOK1 to LOOK6 in CNF, level 6.
-Then send yourself an email to an address outside the BBS and look at it.
+
+SIGN THE MAIL BETWEEN YOUR USERS TOO
+This is off until you turn it on: press S, set "Mail on this BBS" to YES and
+save.  It works at once.  Then press C, and T there: you get a test message
+from yourself, and the page tells you if it was signed.  It needs no internet
+mail.  The signature is added about a second after a message is sent.
 
 COMING FROM DIALSIG 1.0 TO 4.5 (WORLDGROUP)
 This is a new program with the same job.  The old DIALSIG.DAT and
@@ -78,7 +86,8 @@ Back up the DIALSIG folder with the BBS shut down.
 TESTING
 Every build walks a simulated BBS through every screen, in ANSI, plain text
 and RIP, and sends messages and Finger requests through stand-ins for the
-BBS's mail and Finger servers.  It has not run on a real board yet.
+BBS's mail and Finger servers and its messaging engine.  Signing the mail
+between users has not run on a real board yet: use key C, then T, to try it.
 
 SOURCES
 MBBS v10 Server Developer's Guide and module SDK; RFC 3676 (the "-- " line),
