@@ -1,14 +1,14 @@
 {
   "name": "DIALSIG",
-  "description": "Signatures under internet mail, and Finger plans, for The Major BBS v10",
-  "version": "5.1.1",
-  "tag": "DIALSIG-v5.1.1",
+  "description": "Signatures under internet mail and mail between users, and Finger plans, for",
+  "version": "5.2.1",
+  "tag": "DIALSIG-v5.2.1",
   "published": "2026-12-25",
-  "setup": "https://github.com/Dialsoft/dialsig-releases/releases/download/DIALSIG-v5.1.1/DIALSIG-v5.1.1-Setup.exe",
-  "setup_size": 355694,
-  "zip": "https://github.com/Dialsoft/dialsig-releases/releases/download/DIALSIG-v5.1.1/DIALSIG-v5.1.1.zip",
-  "zip_size": 86886,
-  "release": "https://github.com/Dialsoft/dialsig-releases/releases/tag/DIALSIG-v5.1.1",
+  "setup": "https://github.com/Dialsoft/dialsig-releases/releases/download/DIALSIG-v5.2.1/DIALSIG-v5.2.1-Setup.exe",
+  "setup_size": 362646,
+  "zip": "https://github.com/Dialsoft/dialsig-releases/releases/download/DIALSIG-v5.2.1/DIALSIG-v5.2.1.zip",
+  "zip_size": 94942,
+  "release": "https://github.com/Dialsoft/dialsig-releases/releases/tag/DIALSIG-v5.2.1",
   "notes": "https://raw.githubusercontent.com/Dialsoft/dialsig-releases/main/RELEASE_NOTES.md",
   "install": "https://raw.githubusercontent.com/Dialsoft/dialsig-releases/main/INSTALL.TXT"
 }
