@@ -9,6 +9,20 @@
 Newest first. Each `## vX.Y.Z` section becomes a GitHub release (zip + Setup.exe)
 and is shipped inside the package as DIALSIG\DIALSIG.RLN.
 
+## v5.2.2 (2026-12-26) NEXT and BACK no longer lock the settings pages
+
+> Turning from one settings page to the next no longer locks up the line
+
+Fixed
+- Choosing **NEXT** or **BACK** in the Exit field of a settings page locked up
+  the Sysop's line until it was hung up. 5.0.1, 5.1.1 and 5.2.1 have this
+  fault. The page now closes the way SAVE does, is saved, and the other page
+  opens.
+- If the line drops while a settings page is open, nothing on that page is
+  saved. Before, a page that was only half filled in could be.
+
+Nothing else has changed. Your settings and data stay as they are.
+
 ## v5.2.1 (2026-12-25) Signs mail between users, and shows what is on
 
 > Mail inside the BBS can be signed too, and the page says clearly if signatures are on

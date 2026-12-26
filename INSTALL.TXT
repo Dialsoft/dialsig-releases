@@ -1,4 +1,4 @@
-DIALSIG  Internet Signatures for The Major BBS v10     Install Guide  v5.2.1
+DIALSIG  Internet Signatures for The Major BBS v10     Install Guide  v5.2.2
 ============================================================================
 
 Puts a user's signature under every message that leaves the BBS for the
@@ -15,7 +15,7 @@ WHAT YOU NEED
 
 OPTION A: INSTALLER (easiest)
 1. Shut the BBS down completely.
-2. Double-click DIALSIG-v5.2.1-Setup.exe.
+2. Double-click DIALSIG-v5.2.2-Setup.exe.
    Windows may say "Windows protected your PC" because the file is new
    and unsigned: click "More info", then "Run anyway".
 3. Check the folder (C:\BBSV10) and click Install.
@@ -25,7 +25,7 @@ OPTION B: ZIP
 1. Shut the BBS down completely.
 2. Upgrading?  Copy C:\BBSV10\DIALSIG.MSG to C:\BBSV10\DIALSIG\OLD.MSG and
    delete C:\BBSV10\DIALSIG.MCV.
-3. Unzip DIALSIG-v5.2.1.zip into C:\BBSV10, keeping the folders.
+3. Unzip DIALSIG-v5.2.2.zip into C:\BBSV10, keeping the folders.
 4. Upgrading and want to keep your CNF text edits?  In C:\BBSV10 run:
      DIALSIG\DIALMRG DIALSIG\OLD.MSG DIALSIG.MSG DIALSIG.MSG
 5. Start the BBS.
