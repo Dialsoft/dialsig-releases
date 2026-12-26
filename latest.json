@@ -1,14 +1,14 @@
 {
   "name": "DIALSIG",
   "description": "Signatures under internet mail and mail between users, and Finger plans, for",
-  "version": "5.2.1",
-  "tag": "DIALSIG-v5.2.1",
-  "published": "2026-12-25",
-  "setup": "https://github.com/Dialsoft/dialsig-releases/releases/download/DIALSIG-v5.2.1/DIALSIG-v5.2.1-Setup.exe",
-  "setup_size": 362646,
-  "zip": "https://github.com/Dialsoft/dialsig-releases/releases/download/DIALSIG-v5.2.1/DIALSIG-v5.2.1.zip",
-  "zip_size": 94942,
-  "release": "https://github.com/Dialsoft/dialsig-releases/releases/tag/DIALSIG-v5.2.1",
+  "version": "5.2.2",
+  "tag": "DIALSIG-v5.2.2",
+  "published": "2026-12-26",
+  "setup": "https://github.com/Dialsoft/dialsig-releases/releases/download/DIALSIG-v5.2.2/DIALSIG-v5.2.2-Setup.exe",
+  "setup_size": 363192,
+  "zip": "https://github.com/Dialsoft/dialsig-releases/releases/download/DIALSIG-v5.2.2/DIALSIG-v5.2.2.zip",
+  "zip_size": 95189,
+  "release": "https://github.com/Dialsoft/dialsig-releases/releases/tag/DIALSIG-v5.2.2",
   "notes": "https://raw.githubusercontent.com/Dialsoft/dialsig-releases/main/RELEASE_NOTES.md",
   "install": "https://raw.githubusercontent.com/Dialsoft/dialsig-releases/main/INSTALL.TXT"
 }
